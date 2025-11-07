@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bear Ninja Hunter - Revisited</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h2> Bear •  Ninja •  Hunter</h2>
+
+    <section id="intro-section">
+      <ul class="rules">
+        <li>Bear beats Ninja  </li>
+        <li>Ninja beats Hunter </li>
+        <li>Hunter beats Bear </li>
+      </ul>
+
+      <hr class="line" />
+
+      <div class="buttons">
+        <button class="choice" data-choice="Bear">Bear</button>
+        <button class="choice" data-choice="Ninja">Ninja</button>
+        <button class="choice" data-choice="Hunter">Hunter</button>
+      </div>
+
+      <hr class="line" />
+    </section>
+
+    <section id="result-section" class="hidden">
+      <div class="result-box">
+        <p id="result-text"></p>
+      </div>
+
+      <div class="scoreboard">
+        <p><strong>Scoreboard</strong></p>
+        <p id="score">Player: 0 | Computer: 0</p>
+      </div>
+
+      <div class="result-buttons">
+        <button id="play-again">Play Again</button>
+        <button id="end-session">Terminer la session</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
